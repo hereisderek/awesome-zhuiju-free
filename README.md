@@ -1,5 +1,5 @@
-> **Home-network fork.** Status columns below were checked from a home connection in NZ on 2026-12-16
-> (upstream commit `3351f01`). [Full report](https://github.com/hereisderek/awesome-zhuiju-free/blob/reports/report.md) ·
+> **Home-network fork.** Status columns below were checked from a home connection in NZ on 2026-12-17
+> (upstream commit `e28a8b3`). [Full report](https://github.com/hereisderek/awesome-zhuiju-free/blob/reports/report.md) ·
 > [Pages](https://hereisderek.github.io/awesome-zhuiju-free/) · upstream: [laoma528/awesome-zhuiju-free](https://github.com/laoma528/awesome-zhuiju-free).
 > Branches: `main` = untouched upstream mirror (Sync fork), `local` (default) = this README + workflow, `reports` = results.
 
@@ -30,7 +30,7 @@
   <!-- resource-count:start -->
 <a href="resources/resources.json"><img src="https://img.shields.io/badge/已收录-136_个资源-00A98F?style=flat-square" alt="已收录 136 个资源" height="24"></a>
 <!-- resource-count:end -->
-  <a href="https://github.com/laoma528/awesome-zhuiju-free/actions/workflows/check-availability.yml"><img src="https://img.shields.io/badge/检测时间-2026--12--16-00B4D8?style=flat-square" alt="检测时间 2026-12-16" height="24"></a>
+  <a href="https://github.com/laoma528/awesome-zhuiju-free/actions/workflows/check-availability.yml"><img src="https://img.shields.io/badge/检测时间-2026--12--17-00B4D8?style=flat-square" alt="检测时间 2026-12-17" height="24"></a>
   <a href="https://github.com/laoma528/awesome-zhuiju-free/stargazers"><img src="https://img.shields.io/github/stars/laoma528/awesome-zhuiju-free?style=flat-square&label=Stars&color=F7B801" alt="GitHub Stars" height="24"></a>
   <a href="https://github.com/laoma528/awesome-zhuiju-free/forks"><img src="https://img.shields.io/github/forks/laoma528/awesome-zhuiju-free?style=flat-square&label=Forks&color=38BDF8" alt="GitHub Forks" height="24"></a>
   <a href="https://creativecommons.org/licenses/by/4.0/"><img src="https://img.shields.io/badge/许可证-CC_BY_4.0-6F42C1?style=flat-square" alt="许可证 CC BY 4.0" height="24"></a>
@@ -116,7 +116,7 @@
 | [101Movies](<https://101movies.pages.dev/>) | 开源免登录影视站（[@dexterchock](<https://github.com/dexterchock>)贡献） | 🌟&#8288;🌟&#8288;🌟&#8288;🌟&#8288;🌟 | <!-- availability:101movies-pages-dev-62 -->🟢&#8288;可&#8288;访问<!-- /availability:101movies-pages-dev-62 --> | <!-- availability-date:101movies-pages-dev-62 -->2026&#8209;12&#8209;17<!-- /availability-date:101movies-pages-dev-62 --> |
 | [可可影视](<https://www.kkys14.com/>) | 最新Netflix新剧（可访问） | 🌟&#8288;🌟&#8288;🌟&#8288;🌟&#8288;🌟 | <!-- availability:103-39-111-180-29 -->🔴&#8288;无法&#8288;访问<!-- /availability:103-39-111-180-29 --> | <!-- availability-date:103-39-111-180-29 -->2026&#8209;12&#8209;17<!-- /availability-date:103-39-111-180-29 --> |
 | [ZIP0](<https://zip0.com/?r=KBDIG8>) | 在线影视搜索与播放 | 🌟&#8288;🌟&#8288;🌟&#8288;🌟&#8288;🌟 | <!-- availability:zip0 -->🟢&#8288;可&#8288;访问<!-- /availability:zip0 --> | <!-- availability-date:zip0 -->2026&#8209;12&#8209;17<!-- /availability-date:zip0 --> |
-| [剧踪影院](<https://www.juzong01.me/>) | 海内外 SVIP 超前更新 | 🌟&#8288;🌟&#8288;🌟&#8288;🌟&#8288;🌟 | <!-- availability:juzong -->🟡&#8288;访问&#8288;受限<!-- /availability:juzong --> | <!-- availability-date:juzong -->2026&#8209;12&#8209;17<!-- /availability-date:juzong --> |
+| [剧踪影院](<https://www.juzong01.me/>) | 海内外 SVIP 超前更新 | 🌟&#8288;🌟&#8288;🌟&#8288;🌟&#8288;🌟 | <!-- availability:juzong -->🔴&#8288;无法&#8288;访问<!-- /availability:juzong --> | <!-- availability-date:juzong -->2026&#8209;12&#8209;17<!-- /availability-date:juzong --> |
 | [简云影视](<https://jianyunys.com/>) | 纯净无广告/1080P高清秒播 | 🌟&#8288;🌟&#8288;🌟&#8288;🌟&#8288;🌟 | <!-- availability:jianyunys -->🟢&#8288;可&#8288;访问<!-- /availability:jianyunys --> | <!-- availability-date:jianyunys -->2026&#8209;12&#8209;17<!-- /availability-date:jianyunys --> |
 | [片库](<https://4k01.pianku.online/>) | 纯净无广告/1080P高清秒播 | 🌟&#8288;🌟&#8288;🌟&#8288;🌟&#8288;🌟 | <!-- availability:pianku -->🟢&#8288;可&#8288;访问<!-- /availability:pianku --> | <!-- availability-date:pianku -->2026&#8209;12&#8209;17<!-- /availability-date:pianku --> |
 | [66 大片网](<https://www.77dpw.vip/>) | 免费电影在线观看 | 🌟&#8288;🌟&#8288;🌟&#8288;🌟&#8288;🌟 | <!-- availability:66-dapianwang -->🟢&#8288;可&#8288;访问<!-- /availability:66-dapianwang --> | <!-- availability-date:66-dapianwang -->2026&#8209;12&#8209;17<!-- /availability-date:66-dapianwang --> |
@@ -240,10 +240,10 @@
 | [4k观影](<https://gy4k.top>) | 免费磁力链接电影下载 | 🌟&#8288;🌟&#8288;🌟&#8288;🌟&#8288;🌟 | <!-- availability:gy4k -->🟢&#8288;可&#8288;访问<!-- /availability:gy4k --> | <!-- availability-date:gy4k -->2026&#8209;12&#8209;17<!-- /availability-date:gy4k --> |
 | [BD影视聚合](<https://www.juhebd.com/>) | 最新高清电影电视剧下载 | 🌟&#8288;🌟&#8288;🌟&#8288;🌟&#8288;🌟 | <!-- availability:juhebd -->🟡&#8288;访问&#8288;受限<!-- /availability:juhebd --> | <!-- availability-date:juhebd -->2026&#8209;12&#8209;17<!-- /availability-date:juhebd --> |
 | [BD电影首发](<https://www.bdflixs.com/>) | 4K蓝光高清电影更新 | 🌟&#8288;🌟&#8288;🌟&#8288;🌟&#8288;🌟 | <!-- availability:bdflixs -->🔴&#8288;无法&#8288;访问<!-- /availability:bdflixs --> | <!-- availability-date:bdflixs -->2026&#8209;12&#8209;17<!-- /availability-date:bdflixs --> |
-| [找电影时光](<https://www.ldysg.win/>) | 影视高清晰无水印下载 | 🌟&#8288;🌟&#8288;🌟&#8288;🌟&#8288;🌟 | <!-- availability:ldysg -->🟢&#8288;可&#8288;访问<!-- /availability:ldysg --> | <!-- availability-date:ldysg -->2026&#8209;12&#8209;17<!-- /availability-date:ldysg --> |
+| [找电影时光](<https://www.ldysg.win/>) | 影视高清晰无水印下载 | 🌟&#8288;🌟&#8288;🌟&#8288;🌟&#8288;🌟 | <!-- availability:ldysg -->🔴&#8288;无法&#8288;访问<!-- /availability:ldysg --> | <!-- availability-date:ldysg -->2026&#8209;12&#8209;17<!-- /availability-date:ldysg --> |
 | [磁力帝](<https://www.cld123.com>) | 地址发布页cldi.top | 🌟&#8288;🌟&#8288;🌟&#8288;🌟&#8288;🌟 | <!-- availability:cilidi -->🟡&#8288;访问&#8288;受限<!-- /availability:cilidi --> | <!-- availability-date:cilidi -->2026&#8209;12&#8209;17<!-- /availability-date:cilidi --> |
 | [SeedHub](<https://sidhub.cc/>) | 影视&动漫分享，页面纯净、无广告 | 🌟&#8288;🌟&#8288;🌟&#8288;🌟&#8288;🌟 | <!-- availability:sidhub-cc-7 -->🟡&#8288;访问&#8288;受限<!-- /availability:sidhub-cc-7 --> | <!-- availability-date:sidhub-cc-7 -->2026&#8209;12&#8209;17<!-- /availability-date:sidhub-cc-7 --> |
-| [POMO](<https://pomo.mom/>) | 4K原盘免费下载 | 🌟&#8288;🌟&#8288;🌟&#8288;🌟&#8288;🌟 | <!-- availability:4k-yuanpan -->🟢&#8288;可&#8288;访问<!-- /availability:4k-yuanpan --> | <!-- availability-date:4k-yuanpan -->2026&#8209;12&#8209;17<!-- /availability-date:4k-yuanpan --> |
+| [POMO](<https://pomo.mom/>) | 4K原盘免费下载 | 🌟&#8288;🌟&#8288;🌟&#8288;🌟&#8288;🌟 | <!-- availability:4k-yuanpan -->🔴&#8288;无法&#8288;访问<!-- /availability:4k-yuanpan --> | <!-- availability-date:4k-yuanpan -->2026&#8209;12&#8209;17<!-- /availability-date:4k-yuanpan --> |
 | [BT世界网](<https://www.btsj6.com>) | 高清电影美剧BT种子迅雷下载 | 🌟&#8288;🌟&#8288;🌟&#8288;🌟&#8288;🌟 | <!-- availability:btshijiewang -->🟢&#8288;可&#8288;访问<!-- /availability:btshijiewang --> | <!-- availability-date:btshijiewang -->2026&#8209;12&#8209;17<!-- /availability-date:btshijiewang --> |
 | [BT影视](<https://www.btbtla.com>) | 4k高清电影BT下载 | 🌟&#8288;🌟&#8288;🌟&#8288;🌟&#8288;🌟 | <!-- availability:bt-yingshi -->🟢&#8288;可&#8288;访问<!-- /availability:bt-yingshi --> | <!-- availability-date:bt-yingshi -->2026&#8209;12&#8209;17<!-- /availability-date:bt-yingshi --> |
 | [美剧粉](<https://www.mjf2020.com>) | 全部高清无广告 | 🌟&#8288;🌟&#8288;🌟&#8288;🌟&#8288;🌟 | <!-- availability:meijufen -->🟢&#8288;可&#8288;访问<!-- /availability:meijufen --> | <!-- availability-date:meijufen -->2026&#8209;12&#8209;17<!-- /availability-date:meijufen --> |
@@ -315,7 +315,7 @@
 
 | 资源 | 地址 | 推荐指数 | 状态 | 检测时间 |
 | --- | --- | :---: | :---: | :---: |
-| VMA | `https://pan.vma.cc/down.php/f83b92a24d61858666f13c5db938a292.txt` | 🌟&#8288;🌟&#8288;🌟&#8288;🌟&#8288;🌟 | <!-- availability:vma-iptv-source -->🔴&#8288;无法&#8288;访问<!-- /availability:vma-iptv-source --> | <!-- availability-date:vma-iptv-source -->2026&#8209;12&#8209;17<!-- /availability-date:vma-iptv-source --> |
+| VMA | `https://pan.vma.cc/down.php/f83b92a24d61858666f13c5db938a292.txt` | 🌟&#8288;🌟&#8288;🌟&#8288;🌟&#8288;🌟 | <!-- availability:vma-iptv-source -->🟢&#8288;可&#8288;访问<!-- /availability:vma-iptv-source --> | <!-- availability-date:vma-iptv-source -->2026&#8209;12&#8209;17<!-- /availability-date:vma-iptv-source --> |
 | 饭太硬 | `http://www.饭太硬.cc/tv` | 🌟&#8288;🌟&#8288;🌟&#8288;🌟&#8288;🌟 | <!-- availability:fan-tai-ying-iptv -->🟢&#8288;可&#8288;访问<!-- /availability:fan-tai-ying-iptv --> | <!-- availability-date:fan-tai-ying-iptv -->2026&#8209;12&#8209;17<!-- /availability-date:fan-tai-ying-iptv --> |
 | 肥猫 | `http://肥猫.net/tv` | 🌟&#8288;🌟&#8288;🌟&#8288;🌟&#8288;🌟 | <!-- availability:fei-mao-iptv -->🟢&#8288;可&#8288;访问<!-- /availability:fei-mao-iptv --> | <!-- availability-date:fei-mao-iptv -->2026&#8209;12&#8209;17<!-- /availability-date:fei-mao-iptv --> |
 
