@@ -1,5 +1,5 @@
-> **Home-network fork.** Status columns below were checked from a home connection in NZ on 2026-12-25
-> (upstream commit `91eb119`). [Full report](https://github.com/hereisderek/awesome-zhuiju-free/blob/reports/report.md) ·
+> **Home-network fork.** Status columns below were checked from a home connection in NZ on 2026-12-26
+> (upstream commit `b9f7d63`). [Full report](https://github.com/hereisderek/awesome-zhuiju-free/blob/reports/report.md) ·
 > [Pages](https://hereisderek.github.io/awesome-zhuiju-free/) · upstream: [laoma528/awesome-zhuiju-free](https://github.com/laoma528/awesome-zhuiju-free).
 > Branches: `main` = untouched upstream mirror (Sync fork), `local` (default) = this README + workflow, `reports` = results.
 
@@ -30,7 +30,7 @@
   <!-- resource-count:start -->
 <a href="resources/resources.json"><img src="https://img.shields.io/badge/已收录-137_个资源-00A98F?style=flat-square" alt="已收录 137 个资源" height="24"></a>
 <!-- resource-count:end -->
-  <a href="https://github.com/laoma528/awesome-zhuiju-free/actions/workflows/check-availability.yml"><img src="https://img.shields.io/badge/检测时间-2026--12--25-00B4D8?style=flat-square" alt="检测时间 2026-12-25" height="24"></a>
+  <a href="https://github.com/laoma528/awesome-zhuiju-free/actions/workflows/check-availability.yml"><img src="https://img.shields.io/badge/检测时间-2026--12--26-00B4D8?style=flat-square" alt="检测时间 2026-12-26" height="24"></a>
   <a href="https://github.com/laoma528/awesome-zhuiju-free/stargazers"><img src="https://img.shields.io/github/stars/laoma528/awesome-zhuiju-free?style=flat-square&label=Stars&color=F7B801" alt="GitHub Stars" height="24"></a>
   <a href="https://github.com/laoma528/awesome-zhuiju-free/forks"><img src="https://img.shields.io/github/forks/laoma528/awesome-zhuiju-free?style=flat-square&label=Forks&color=38BDF8" alt="GitHub Forks" height="24"></a>
   <a href="https://creativecommons.org/licenses/by/4.0/"><img src="https://img.shields.io/badge/许可证-CC_BY_4.0-6F42C1?style=flat-square" alt="许可证 CC BY 4.0" height="24"></a>
